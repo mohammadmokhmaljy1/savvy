@@ -10,7 +10,7 @@
         <form action="" method="post" autocomplete="on" id="login-form" class="g24 f-cen f-col bg-secondary p24 r12 box-shadow">
             <img src="assets/images/logo.jpg" alt="" style="width: 100px;" class="r50">
 
-            <h2>تسجيل الدخول</h2>
+            <h2>Sign in</h2>
 
             <div class="input-box">
                 <input type="email" name="email" id="email" required tabindex="1" autofocus autocomplete="email">
